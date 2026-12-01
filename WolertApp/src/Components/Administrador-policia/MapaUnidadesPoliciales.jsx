@@ -44,19 +44,19 @@ function obtenerUrlMapbox(estilo) {
 
 
 const ICONO_UNIDAD = L.icon({
-  iconUrl: "../../../public/img/unidad.jpeg",
-  iconSize: [28, 46],
-  iconAnchor: [14, 46],
-  popupAnchor: [0, -46],
+  iconUrl: "/img/unidad.png",
+  iconSize: [46, 62],
+  iconAnchor: [23, 58],
+  popupAnchor: [0, -54],
   className: "marcador-policia",
 });
 
 const ICONO_SELECCION = L.icon({
-  iconUrl: "../../../public/img/CAIMAPA.png",
-  iconSize: [90, 118],
-  iconAnchor: [45, 117],
-  popupAnchor: [0, -110],
-  className: "unidad-marcador-seleccionado",
+  iconUrl: "/img/unidad.png",
+  iconSize: [56, 76],
+  iconAnchor: [28, 71],
+  popupAnchor: [0, -66],
+  className: "marcador-policia unidad-marcador-seleccionado",
 });
 
 

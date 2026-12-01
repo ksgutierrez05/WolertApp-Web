@@ -722,3 +722,19 @@
     padding: 7px;
   }
 }
+/* Marcador de unidades policiales */
+
+.marcador-policia {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  object-fit: contain;
+  image-rendering: auto;
+}
+
+/* Marcador de ubicación seleccionada */
+
+.unidad-marcador-seleccionado {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+}

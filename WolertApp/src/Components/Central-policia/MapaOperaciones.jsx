@@ -58,18 +58,18 @@ const crearIconoAlerta = (prioridad) => {
 
 const ICONOS = {
   alarmas: L.icon({
-    iconUrl: `${import.meta.env.BASE_URL}img/alarma.png`,
+    iconUrl: "/img/alarma.png",
     iconSize: [52, 60],
     iconAnchor: [26, 59],
     popupAnchor: [0, -52],
   }),
 
   unidades: L.icon({
-    iconUrl: `${import.meta.env.BASE_URL}img/unidad.jpeg`,
-    iconSize: [36, 59],
-    iconAnchor: [18, 59],
-    popupAnchor: [0, -52],
-    className: "mapa-central-pin-policia",
+    iconUrl: "/img/unidad.png",
+    iconSize: [46, 62],
+    iconAnchor: [23, 58],
+    popupAnchor: [0, -54],
+    className: "marcador-policia",
   }),
 };
 
