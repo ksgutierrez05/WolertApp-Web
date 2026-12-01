@@ -58,14 +58,14 @@ const crearIconoAlerta = (prioridad) => {
 
 const ICONOS = {
   alarmas: L.icon({
-    iconUrl: "/img/alarma.png",
+    iconUrl: `${import.meta.env.BASE_URL}img/alarma.png`,
     iconSize: [52, 60],
     iconAnchor: [26, 59],
     popupAnchor: [0, -52],
   }),
 
   unidades: L.icon({
-    iconUrl: "/img/unidad.jpeg",
+    iconUrl: `${import.meta.env.BASE_URL}img/unidad.jpeg`,
     iconSize: [36, 59],
     iconAnchor: [18, 59],
     popupAnchor: [0, -52],
