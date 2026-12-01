@@ -1181,3 +1181,14 @@ body.rol-policia
     padding: 9px 12px;
   }
 }
+/* Marcador de unidades policiales */
+
+.mapa-central-pin-policia {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  object-fit: contain;
+  object-position: bottom center;
+  image-rendering: auto;
+}
